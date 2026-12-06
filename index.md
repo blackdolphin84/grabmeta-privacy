@@ -36,9 +36,9 @@ The developer does not receive the URL, the cookies, or the video. There is no G
 ### Data that stays on the phone
 
 - The video file, and the title when the page provides one, is saved in your gallery at Movies/GrabMeta through Android's MediaStore. It stays there until you delete it. Sharing it is a separate action you take, through WhatsApp or the Android share sheet. GrabMeta does not upload the file.
-- Only if you tap "Add "Sent via GrabMeta" label" on a downloaded video, GrabMeta adds a small label to the corner of that video and saves it in place of the original. This is done on the phone with Android's own video encoder. Nothing is sent anywhere to do it. Videos are never labelled automatically.
+- Only if you tap the "Add … label" button on a downloaded video, GrabMeta adds a small "Sent via GrabMeta" label (or "Sent from" and the name you set) to the corner of that video and saves it in place of the original. This is done on the phone with Android's own video encoder. Nothing is sent anywhere to do it. Videos are never labelled automatically.
 - If "Remove the video from the gallery when WhatsApp opens" is on (the default), GrabMeta hands WhatsApp a private copy kept in the app's private files and removes the gallery copy as soon as WhatsApp opens. Other apps cannot see that private copy. GrabMeta deletes it after 24 hours.
-- Three settings are stored in app preferences: whether to open WhatsApp after a download, whether to remove the gallery copy when WhatsApp opens, and whether the screen is light, dark, or following the system. Android backup may include these preferences if you have device backup turned on. They are not sent to the developer.
+- Four settings are stored in app preferences: whether to open WhatsApp after a download, whether to remove the gallery copy when WhatsApp opens, whether the screen is light, dark, or following the system, and the name shown on the label. Android backup may include these preferences if you have device backup turned on. They are not sent to the developer.
 - While GrabMeta is in the foreground and the link box is empty, the app reads the clipboard to look for a supported link. Any other clipboard text is ignored. Clipboard contents are not stored and are not sent anywhere unless you then download that link.
 - To decide whether to open WhatsApp or WhatsApp Business, the app checks whether those two packages are installed. The result stays on the phone.
 
@@ -85,9 +85,9 @@ GrabMeta לא מבקשת ולא שומרת את הסיסמה שלך לאף אח�
 ### מידע שנשאר בטלפון
 
 - קובץ הסרטון, והכותרת אם הדף סיפק אותה, נשמרים בגלריה ב-Movies/GrabMeta דרך MediaStore של אנדרואיד. הם נשארים שם עד שמוחקים אותם. שיתוף הוא פעולה נפרדת שלך, דרך וואטסאפ או גיליון השיתוף של אנדרואיד. GrabMeta לא מעלה את הקובץ.
-- רק אם לוחצים על "Add "Sent via GrabMeta" label" בסרטון שהורד, GrabMeta מוסיפה לפינת הסרטון תווית קטנה ושומרת אותו במקום המקורי. זה נעשה בטלפון, עם מקודד הווידאו של אנדרואיד עצמו. שום דבר לא נשלח לשום מקום לצורך זה. סרטונים אף פעם לא מסומנים אוטומטית.
+- רק אם לוחצים על הכפתור "Add … label" בסרטון שהורד, GrabMeta מוסיפה לפינת הסרטון תווית קטנה "Sent via GrabMeta" (או "Sent from" והשם שהגדרת) ושומרת אותו במקום המקורי. זה נעשה בטלפון, עם מקודד הווידאו של אנדרואיד עצמו. שום דבר לא נשלח לשום מקום לצורך זה. סרטונים אף פעם לא מסומנים אוטומטית.
 - אם ההגדרה "הסרת הסרטון מהגלריה כשוואטסאפ נפתח" פועלת (ברירת המחדל), GrabMeta מעבירה לוואטסאפ עותק פרטי שנשמר בקבצים הפרטיים של האפליקציה, ומוחקת את העותק שבגלריה ברגע שוואטסאפ נפתח. אפליקציות אחרות לא רואות את העותק הפרטי. GrabMeta מוחקת אותו אחרי 24 שעות.
-- שלוש הגדרות נשמרות בהעדפות האפליקציה: האם לפתוח את וואטסאפ אחרי הורדה, האם להסיר את העותק מהגלריה כשוואטסאפ נפתח, והאם המסך בהיר, כהה, או לפי המערכת. גיבוי של אנדרואיד עשוי לכלול את ההעדפות האלה אם גיבוי המכשיר פועל. הן לא נשלחות למפתח.
+- ארבע הגדרות נשמרות בהעדפות האפליקציה: האם לפתוח את וואטסאפ אחרי הורדה, האם להסיר את העותק מהגלריה כשוואטסאפ נפתח, האם המסך בהיר, כהה, או לפי המערכת, והשם שמופיע על התווית. גיבוי של אנדרואיד עשוי לכלול את ההעדפות האלה אם גיבוי המכשיר פועל. הן לא נשלחות למפתח.
 - כש-GrabMeta בחזית ותיבת הלינק ריקה, האפליקציה קוראת את לוח ההעתקה כדי לחפש לינק נתמך. כל טקסט אחר בלוח ההעתקה מתעלמים ממנו. תוכן הלוח לא נשמר ולא נשלח לשום מקום, אלא אם אחר כך מורידים את הלינק הזה.
 - כדי להחליט אם לפתוח את וואטסאפ או את וואטסאפ ביזנס, האפליקציה בודקת אם שתי החבילות האלה מותקנות. התוצאה נשארת בטלפון.
 
